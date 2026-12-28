@@ -136,6 +136,15 @@ func Load() (*Config, error) {
 		return nil, fmt.Errorf("failed to parse config: %w", err)
 	}
 
+	// Migrate providers that have been removed (their sites are gone)
+	switch cfg.Provider.Provider {
+	case "aniwatch", "aniworld":
+		logger.Warn("Configured provider was removed; switching to miruro", map[string]interface{}{
+			"provider": cfg.Provider.Provider,
+		})
+		cfg.Provider.Provider = "miruro"
+	}
+
 	// Validate configuration
 	if err := cfg.Validate(); err != nil {
 		logger.Error("Configuration validation failed", err, map[string]interface{}{

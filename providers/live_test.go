@@ -58,10 +58,8 @@ func TestLiveProviders(t *testing.T) {
 	providers := []Provider{
 		NewMiruroProvider(),
 		NewAllAnimeProvider(),
-		NewAniWatchProvider(),
 		NewYugenProvider(),
 		NewHDRezkaProvider(),
-		NewAniWorldProvider(),
 	}
 
 	for _, p := range providers {

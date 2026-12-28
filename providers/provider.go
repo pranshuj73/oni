@@ -50,18 +50,12 @@ func GetProvider(name string) (Provider, error) {
 	case "allanime":
 		logger.Info("Using AllAnime provider", nil)
 		baseProvider = NewAllAnimeProvider()
-	case "aniwatch":
-		logger.Info("Using AniWatch provider", nil)
-		baseProvider = NewAniWatchProvider()
 	case "yugen":
 		logger.Info("Using Yugen provider", nil)
 		baseProvider = NewYugenProvider()
 	case "hdrezka":
 		logger.Info("Using HDRezka provider", nil)
 		baseProvider = NewHDRezkaProvider()
-	case "aniworld":
-		logger.Info("Using AniWorld provider", nil)
-		baseProvider = NewAniWorldProvider()
 	default:
 		logger.Error("Unknown provider", nil, map[string]interface{}{
 			"provider": name,

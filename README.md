@@ -28,7 +28,7 @@ i built this because i love the concept of a terminal-based anime streaming clie
 ## features
 
 - beautiful terminal UI - interactive menus powered by Bubble Tea and Lipgloss
-- multiple providers - support for allanime, aniwatch, yugen, hdrezka, and aniworld
+- multiple providers - support for miruro, allanime, yugen, and hdrezka
 - anilist integration - sync your watch progress, scores, and status with AniList
 - discord presence - show what you're watching on Discord (optional)
 - multiple players - support for mpv, vlc, and iina
@@ -72,7 +72,7 @@ oni -e
 
 - `player`: video player to use (`mpv`, `vlc`, or `iina`). defaults to `mpv`.
 - `player_arguments`: additional arguments to pass to the player.
-- `provider`: anime provider (`allanime`, `aniwatch`, `yugen`, `hdrezka`, or `aniworld`). defaults to `allanime`.
+- `provider`: anime provider (`miruro`, `allanime`, `yugen`, or `hdrezka`). defaults to `miruro`.
 - `quality`: video quality (e.g., `1080`, `720`, `480`). defaults to `1080`.
 - `sub_or_dub`: audio type (`sub` or `dub`). defaults to `sub`.
 - `subs_language`: subtitle language. defaults to `english`.
@@ -131,7 +131,7 @@ oni -d
 oni -q 720
 
 # use a specific provider
-oni -w aniwatch
+oni -w allanime
 
 # set audio type (sub or dub)
 oni --sub-or-dub dub
@@ -185,15 +185,13 @@ oni -h
 
 ## providers
 
-### allanime (default)
-- fast and reliable
-- good quality streams
-- extensive library
+### miruro (default)
+- matches shows by AniList ID
+- HLS streams with multiple servers, sub and dub
+- English subtitles
 
-### aniwatch
-- high-quality streams
-- multiple subtitle options
-- good for popular anime
+### allanime
+- extensive library
 
 ### yugen
 - alternative source
@@ -205,14 +203,10 @@ oni -h
 - multiple quality options
 - full decryption support implemented
 
-### aniworld
-- german provider
-- good selection
-- M3U8 streams
-
 ## acknowledgements
 
 - [jerry](https://github.com/justchokingaround/jerry) for the original idea and inspiration
+- [ani-cli](https://github.com/pystardust/ani-cli) for the miruro provider logic
 - [Bubble Tea](https://github.com/charmbracelet/bubbletea) for the TUI framework
 - [Lipgloss](https://github.com/charmbracelet/lipgloss) for styling
 - [rich-go](https://github.com/hugolgst/rich-go) for Discord integration
