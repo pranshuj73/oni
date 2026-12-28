@@ -56,6 +56,7 @@ func TestLiveUpstreams(t *testing.T) {
 // each provider, without the retry wrapper so failures surface quickly.
 func TestLiveProviders(t *testing.T) {
 	providers := []Provider{
+		NewMiruroProvider(),
 		NewAllAnimeProvider(),
 		NewAniWatchProvider(),
 		NewYugenProvider(),
@@ -106,6 +107,9 @@ func checkStreamReachable(t *testing.T, v *VideoData) {
 	req.Header.Set("Range", "bytes=0-1023")
 	if v.Referer != "" {
 		req.Header.Set("Referer", v.Referer)
+	}
+	if v.Origin != "" {
+		req.Header.Set("Origin", v.Origin)
 	}
 	resp, err := http.DefaultClient.Do(req)
 	if err != nil {

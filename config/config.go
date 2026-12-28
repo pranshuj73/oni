@@ -72,7 +72,7 @@ func Load() (*Config, error) {
 			PlayerArguments: "",
 		},
 		Provider: ProviderConfig{
-			Provider:    "allanime",
+			Provider:    "miruro",
 			DownloadDir: "",
 			Quality:     "1080",
 		},

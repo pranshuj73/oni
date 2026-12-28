@@ -32,6 +32,7 @@ type VideoData struct {
 	VideoURL     string
 	SubtitleURLs []string
 	Referer      string
+	Origin       string
 }
 
 // GetProvider returns a provider by name, wrapped with retry logic
@@ -43,6 +44,9 @@ func GetProvider(name string) (Provider, error) {
 	var baseProvider Provider
 
 	switch name {
+	case "miruro":
+		logger.Info("Using Miruro provider", nil)
+		baseProvider = NewMiruroProvider()
 	case "allanime":
 		logger.Info("Using AllAnime provider", nil)
 		baseProvider = NewAllAnimeProvider()

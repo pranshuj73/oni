@@ -66,6 +66,10 @@ func (p *MPVPlayer) Play(ctx context.Context, videoData *providers.VideoData, ti
 		})
 	}
 
+	if videoData.Origin != "" {
+		args = append(args, fmt.Sprintf("--http-header-fields-append=Origin:%s", videoData.Origin))
+	}
+
 	// Add resume position
 	if resumeFrom != "" && resumeFrom != "00:00:00" {
 		args = append(args, fmt.Sprintf("--start=%s", resumeFrom))
