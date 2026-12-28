@@ -22,7 +22,7 @@ import (
 	"github.com/pranshuj73/oni/utils"
 )
 
-const version = "0.1.7"
+const version = "0.2.0"
 
 // AppState represents the current application state
 type AppState int
