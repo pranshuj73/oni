@@ -57,7 +57,6 @@ func TestLiveUpstreams(t *testing.T) {
 func TestLiveProviders(t *testing.T) {
 	providers := []Provider{
 		NewMiruroProvider(),
-		NewAllAnimeProvider(),
 		NewYugenProvider(),
 		NewHDRezkaProvider(),
 	}

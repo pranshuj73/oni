@@ -24,7 +24,7 @@ type EpisodeInfo struct {
 	EpisodeID    string
 	EpisodeTitle string
 	MediaType    string // For hdrezka
-	ShowID       string // For allanime
+	ShowID       string // Provider-specific show ID
 }
 
 // VideoData contains video and subtitle information
@@ -47,9 +47,6 @@ func GetProvider(name string) (Provider, error) {
 	case "miruro":
 		logger.Info("Using Miruro provider", nil)
 		baseProvider = NewMiruroProvider()
-	case "allanime":
-		logger.Info("Using AllAnime provider", nil)
-		baseProvider = NewAllAnimeProvider()
 	case "yugen":
 		logger.Info("Using Yugen provider", nil)
 		baseProvider = NewYugenProvider()

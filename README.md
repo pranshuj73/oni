@@ -9,7 +9,7 @@ A terminal anime streaming client written in Go, inspired by [jerry](https://git
 ## Features
 
 - TUI built with Bubble Tea
-- Providers: miruro (default), allanime, yugen, hdrezka
+- Providers: miruro (default), yugen, hdrezka
 - AniList sync (progress, score, status), with an incognito mode to skip it
 - Players: mpv, vlc, iina
 - Watch history and resume
@@ -34,7 +34,7 @@ cd oni && go build
 oni                    # start
 oni -e                 # edit config
 oni -q 720             # set quality
-oni -w allanime        # set provider
+oni -w yugen           # set provider
 oni --sub-or-dub dub   # sub or dub
 oni -d                 # enable Discord presence
 oni -h                 # help
@@ -68,7 +68,7 @@ player = mpv              ; mpv, vlc, iina
 player_arguments =
 
 [provider]
-provider = miruro         ; miruro, allanime, yugen, hdrezka
+provider = miruro         ; miruro, yugen, hdrezka
 download_dir =
 quality = 1080
 

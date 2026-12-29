@@ -1075,13 +1075,13 @@ Options:
   -h             Show this help
   -q <quality>   Video quality (e.g., 1080, 720)
   -v             Show version
-  -w <provider>  Provider (miruro, allanime, yugen, hdrezka)
+  -w <provider>  Provider (miruro, yugen, hdrezka)
   --sub-or-dub   Audio type (sub, dub)
 
 Examples:
   oni                         # Start interactive menu
   oni -q 720                  # Set quality to 720p
-  oni -w allanime             # Use allanime provider
+  oni -w yugen                # Use yugen provider
 
 `)
 }

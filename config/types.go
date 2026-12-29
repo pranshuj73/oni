@@ -69,7 +69,7 @@ func (c *Config) Validate() error {
 	}
 
 	// Validate provider
-	validProviders := []string{"miruro", "allanime", "yugen", "hdrezka"}
+	validProviders := []string{"miruro", "yugen", "hdrezka"}
 	if !contains(validProviders, c.Provider.Provider) {
 		return fmt.Errorf("invalid provider '%s': must be one of [%s]",
 			c.Provider.Provider, strings.Join(validProviders, ", "))

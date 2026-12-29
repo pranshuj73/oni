@@ -138,7 +138,7 @@ func Load() (*Config, error) {
 
 	// Migrate providers that have been removed (their sites are gone)
 	switch cfg.Provider.Provider {
-	case "aniwatch", "aniworld":
+	case "aniwatch", "aniworld", "allanime":
 		logger.Warn("Configured provider was removed; switching to miruro", map[string]interface{}{
 			"provider": cfg.Provider.Provider,
 		})
